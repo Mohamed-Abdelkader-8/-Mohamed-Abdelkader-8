@@ -21,6 +21,9 @@
 
 [![LinkedIn Badge](https://img.shields.io/badge/LinkedIn-Mohamed%20Abdelkader-blue?style=flat&logo=linkedin)](https://linkedin.com/)
 [![Gmail Badge](https://img.shields.io/badge/Gmail-Contact-red?style=flat&logo=gmail)](mailto:yourmail@gmail.com)
+[![Facebook Badge](https://img.shields.io/badge/Facebook-Mohamed%20Abdelkader-1877F2?style=flat&logo=facebook&logoColor=white)](https://www.facebook.com/share/1SzW1NLATp/?mibextid=wwXIfr)
+[![Portfolio Badge](https://img.shields.io/badge/Portfolio-Visit%20My%20Website-0A66C2?style=flat&logo=google-chrome&logoColor=white)](https://mohamedabdelkader8.netlify.app/)
+
 
 </div>
 
@@ -45,9 +48,7 @@
 ![VS Code](https://img.shields.io/badge/VS_Code-0078D4?style=flat&logo=visual-studio-code&logoColor=white)
 ![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=flat&logo=googlecolab&logoColor=black)
 
-[![LinkedIn Badge](https://img.shields.io/badge/LinkedIn-Mohamed%20Abdelkader-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/mohamed-abdelkader-0b5a59380?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app)
-[![Facebook Badge](https://img.shields.io/badge/Facebook-Mohamed%20Abdelkader-1877F2?style=flat&logo=facebook&logoColor=white)](https://www.facebook.com/share/1SzW1NLATp/?mibextid=wwXIfr)
-[![Portfolio Badge](https://img.shields.io/badge/Portfolio-Visit%20My%20Website-0A66C2?style=flat&logo=google-chrome&logoColor=white)](https://mohamedabdelkader8.netlify.app/)
+
 
 ```python
 # About Me
