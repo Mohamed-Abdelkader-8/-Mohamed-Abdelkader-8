@@ -53,25 +53,60 @@
 ```python
 # About Me
 
-class MohamedAbdelkader():
+class MohamedAbdelkader:
 
     def __init__(self):
         self.name = "Mohamed Abdelkader"
-        self.role = "Data Analyst"
+        self.role = "Aspiring Machine Learning Engineer"
         self.education = "AI & Data Science Student"
-        self.university_year = "Second Year"
+        self.university_year = "Third Year"
+        self.training = "DEPI - Microsoft Machine Learning Track"
         self.language_spoken = ["Arabic", "English"]
-        
+
         self.skills = {
             "Programming": ["Python", "SQL"],
-            "Data Analysis": ["Pandas", "NumPy", "Excel"],
-            "Data Visualization": ["Matplotlib", "Seaborn", "Plotly", "Power BI"],
-            "Tools": ["GitHub", "VS Code", "Streamlit"],
+            "Data Analysis": ["Pandas", "NumPy", "Statistics"],
+            "Machine Learning": [
+                "Scikit-learn",
+                "Supervised Learning",
+                "Unsupervised Learning"
+            ],
+            "Deep Learning": [
+                "Neural Networks",
+                "CNN",
+                "RNN",
+                "LSTM"
+            ],
+            "Computer Vision": ["CNN", "Transfer Learning"],
+            "NLP": [
+                "Text Preprocessing",
+                "TF-IDF",
+                "Word Embeddings",
+                "Transformers"
+            ],
+            "Visualization": [
+                "Matplotlib",
+                "Seaborn",
+                "Plotly",
+                "Power BI"
+            ],
+            "Tools": [
+                "Git",
+                "GitHub",
+                "VS Code",
+                "Jupyter Notebook",
+                "Streamlit"
+            ],
             "Databases": ["MySQL", "SQLite"]
         }
 
     def introduce(self):
-        return "Passionate about Data Analysis, AI, and building useful projects."
+        return (
+            "Passionate about Artificial Intelligence and "
+            "Machine Learning, focused on building practical "
+            "projects and solving real-world problems."
+        )
+
 
 me = MohamedAbdelkader()
 print(me.introduce())
