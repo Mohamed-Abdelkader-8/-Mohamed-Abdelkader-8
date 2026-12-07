@@ -7,26 +7,29 @@
 <h3>Machine Learning Engineer | AI & Data Science Student</h3>
 
 <details>
-<p><strong><summary> Busy analyzing data & building AI projects : </summary></strong></p>
+<p><strong><summary>Busy analyzing data & building AI projects:</summary></strong></p>
 
-- 📊 Working on Data Analysis & Dashboard Projects  
-- 🤖 Learning Machine Learning & AI  
-- 🐍 Improving Python Skills  
-- 📈 Exploring Data Visualization and Business Intelligence  
+- 🤖 Exploring Machine Learning & Deep Learning
+- 🧠 Working on AI, NLP & Computer Vision Projects
+- 🐍 Building projects using Python
+- 📊 Turning data into meaningful insights
+- 🚀 Continuously learning and improving my AI skills
 
 </details>
 
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=flat&color=orange&label=PROFILE+VIEWS)
-![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2FYOUR_USERNAME&count_bg=%2379C83D&title_bg=%23555555&icon=mediafire.svg&icon_color=%23E7E7E7&title=HITS&edge_flat=false)
+![Profile Views](https://komarev.com/ghpvc/?username=Mohamed-Abdelkader-8&style=flat&color=orange&label=PROFILE+VIEWS)
 
-[![LinkedIn Badge](https://img.shields.io/badge/LinkedIn-Mohamed%20Abdelkader-blue?style=flat&logo=linkedin)](https://linkedin.com/)
-[![Gmail Badge](https://img.shields.io/badge/Gmail-Contact-red?style=flat&logo=gmail)](mailto:yourmail@gmail.com)
+![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2FMohamed-Abdelkader-8&count_bg=%2379C83D&title_bg=%23555555&icon=mediafire.svg&icon_color=%23E7E7E7&title=HITS&edge_flat=false)
+
+[![LinkedIn Badge](https://img.shields.io/badge/LinkedIn-Mohamed%20Abdelkader-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/mohamed-abdelkader-0b5a59380/)
+
+[![Gmail Badge](https://img.shields.io/badge/Gmail-Contact-red?style=flat&logo=gmail)](mailto:m.abdelkader.ai@gmail.com)
+
 [![Facebook Badge](https://img.shields.io/badge/Facebook-Mohamed%20Abdelkader-1877F2?style=flat&logo=facebook&logoColor=white)](https://www.facebook.com/share/1SzW1NLATp/?mibextid=wwXIfr)
-[![Portfolio Badge](https://img.shields.io/badge/Portfolio-Visit%20My%20Website-0A66C2?style=flat&logo=google-chrome&logoColor=white)](https://mohamedabdelkader8.netlify.app/)
 
+[![Portfolio Badge](https://img.shields.io/badge/Portfolio-Visit%20My%20Website-0A66C2?style=flat&logo=google-chrome&logoColor=white)](https://mohamed-abdelkader.lovable.app)
 
 </div>
-
 <hr>
 
 ![tools_I_use](https://img.shields.io/badge/-%F0%9F%9A%80%20Tools%20I%20Use-orange)
