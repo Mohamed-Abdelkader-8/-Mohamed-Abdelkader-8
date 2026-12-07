@@ -4,7 +4,7 @@
 <img src="https://github.com/SP-XD/SP-XD/blob/main/images/dev-working_rounded.gif?raw=true" alt="Workspace" width="40%"/><br> 
 
 <h1>Hi, I'm Mohamed Abdelkader 👋</h1>
-<h3>Data Analyst | AI & Data Science Student</h3>
+<h3>Machine Learning Engineer | AI & Data Science Student</h3>
 
 <details>
 <p><strong><summary> Busy analyzing data & building AI projects : </summary></strong></p>
